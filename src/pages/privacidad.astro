@@ -5,7 +5,7 @@ import { withBase } from '../i18n/utils';
 import { SITE } from '../config';
 const logo = withBase('/icon.png');
 const home = withBase('/');
-const updated = '16 de agosto de 2026';
+const updated = '13 de diciembre de 2026';
 ---
 
 <!doctype html>
@@ -146,6 +146,11 @@ const updated = '16 de agosto de 2026';
           reglas de acceso por usuario (RLS).</li>
         <li><strong>Proveedores de mapas</strong> (OpenStreetMap / Protomaps / Thunderforest): al cargar
           mapas online, tu dirección IP les llega como parte de la solicitud de los "tiles".</li>
+        <li><strong>Servicios geográficos abiertos</strong> (OpenStreetMap Nominatim y Overpass,
+          OpenTopoData, Open-Meteo): para nombrar la zona de una ruta, buscar senderos cercanos,
+          corregir la elevación y estimar la temperatura durante la ruta, la app les envía
+          coordenadas de la ruta (y, a Open-Meteo, sus fechas y horas). No les enviamos tu
+          cuenta ni otros datos personales; como en cualquier conexión, les llega tu dirección IP.</li>
         <li><strong>Quien tenga tu enlace de seguimiento en vivo</strong>, mientras la sesión esté
           activa (máx. 12 h).</li>
         <li><strong>Google Play</strong>: distribución de la app y diagnósticos básicos de la tienda.</li>

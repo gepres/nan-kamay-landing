@@ -4,7 +4,7 @@ import { withBase } from '../../i18n/utils';
 import { SITE } from '../../config';
 const logo = withBase('/icon.png');
 const home = withBase('/en');
-const updated = 'August 16, 2026';
+const updated = 'December 13, 2026';
 ---
 
 <!doctype html>
@@ -143,6 +143,11 @@ const updated = 'August 16, 2026';
           and live sessions when you sync. Data is protected by per-user access rules (RLS).</li>
         <li><strong>Map providers</strong> (OpenStreetMap / Protomaps / Thunderforest): when loading
           online maps, your IP address reaches them as part of the tile request.</li>
+        <li><strong>Open geographic services</strong> (OpenStreetMap Nominatim and Overpass,
+          OpenTopoData, Open-Meteo): to name a route's area, find nearby trails, correct elevation
+          and estimate the temperature during the route, the app sends them route coordinates
+          (and, to Open-Meteo, its dates and times). We do not send your account or other personal
+          data; as with any connection, your IP address reaches them.</li>
         <li><strong>Anyone with your live tracking link</strong>, while the session is active (max 12 h).</li>
         <li><strong>Google Play</strong>: app distribution and basic store diagnostics.</li>
       </ul>
